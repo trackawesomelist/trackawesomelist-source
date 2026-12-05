@@ -4236,3 +4236,9 @@ sources:
     files:
       README.md:
         index: true
+  serverdex/awesome-live-mcp-servers:
+    category: Agentic AI
+    default_branch: main
+    files:
+      README.md:
+        index: true
