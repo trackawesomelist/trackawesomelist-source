@@ -11,6 +11,30 @@ sources:
     files:
         README.md:
           index: true
+  open-lists/awesome-czech-slovak:
+    category: Miscellaneous
+    default_branch: main
+    files:
+      README.md:
+        index: true
+  open-lists/awesome-windows-to-mac:
+    category: Platforms
+    default_branch: main
+    files:
+      README.md:
+        index: true
+  open-lists/awesome-privacy-analytics:
+    category: Miscellaneous
+    default_branch: main
+    files:
+      README.md:
+        index: true
+  open-lists/awesome-local-dev:
+    category: Development Environment
+    default_branch: main
+    files:
+      README.md:
+        index: true
   CERN/awesome-cern:
     category: Computer Science
     default_branch: main
