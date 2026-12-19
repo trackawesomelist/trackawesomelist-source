@@ -4236,3 +4236,15 @@ sources:
     files:
       README.md:
         index: true
+  buttercannfly/awesome-mcp-servers:
+    category: Agentic AI
+    default_branch: main
+    files:
+      README.md:
+        index: true
+  buttercannfly/awesome-seo-tools:
+    category: Marketing
+    default_branch: main
+    files:
+      README.md:
+        index: true
