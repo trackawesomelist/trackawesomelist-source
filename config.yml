@@ -4236,3 +4236,9 @@ sources:
     files:
       README.md:
         index: true
+  The-Web-Scraping-Insider/awesome-web-scraping-skills:
+    category: Agentic AI
+    default_branch: main
+    files:
+      README.md:
+        index: true
