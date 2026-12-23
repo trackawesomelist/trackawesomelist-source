@@ -2848,6 +2848,16 @@ sources:
         index: true
         options:
           type: table
+  marcelscruz/public-apis:
+    category: Miscellaneous
+    default_branch: main
+    files:
+      README.md:
+        index: true
+        options:
+          type: table
+          max_heading_level: 3
+          min_heading_level: 3
   public-apis/public-apis:
     files:
       README.md:
